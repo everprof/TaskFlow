@@ -1,0 +1,162 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap");
+
+/* Tailwind CSS v4 */
+@import "tailwindcss";
+
+/* Enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* TaskFlow Typography */
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-heading: "Manrope", sans-serif;
+  --font-brand: "Poppins", sans-serif;
+}
+
+/* Default Theme: Dark */
+:root {
+  font-family: var(--font-sans);
+  color: #f1f5f9;
+  background: #0b1120;
+  color-scheme: dark;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Main backgrounds */
+  --background: #0b1120;
+  --sidebar-background: #0b1120;
+  --header-background: #101827;
+
+  /* Surfaces */
+  --surface: #111a2e;
+  --surface-elevated: #172238;
+  --surface-hover: #19243a;
+  --surface-muted: #0f172a;
+
+  /* Borders */
+  --border: #253149;
+  --border-strong: #334155;
+
+  /* Text */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Accent */
+  --accent: #6366f1;
+  --accent-hover: #4f46e5;
+
+  /* Inputs and overlays */
+  --input-background: #0b1120;
+  --overlay: rgb(2 6 23 / 70%);
+
+  /* Effects */
+  --card-shadow: 0 10px 30px rgb(0 0 0 / 15%);
+}
+
+/* Light Theme */
+:root.light {
+  color: #172033;
+  background: #f8fafc;
+  color-scheme: light;
+
+  /* Main backgrounds */
+  --background: #f8fafc;
+  --sidebar-background: #ffffff;
+  --header-background: #ffffff;
+
+  /* Surfaces */
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --surface-hover: #f1f5f9;
+  --surface-muted: #f8fafc;
+
+  /* Borders */
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* Text */
+  --text-primary: #172033;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  /* Accent */
+  --accent: #4f46e5;
+  --accent-hover: #4338ca;
+
+  /* Inputs and overlays */
+  --input-background: #ffffff;
+  --overlay: rgb(15 23 42 / 45%);
+
+  /* Effects */
+  --card-shadow: 0 10px 30px rgb(15 23 42 / 6%);
+}
+
+/* Global Reset and Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background: var(--background);
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Text Selection */
+::selection {
+  color: #ffffff;
+  background: #6366f1;
+}
+
+/* Accessible Focus */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
